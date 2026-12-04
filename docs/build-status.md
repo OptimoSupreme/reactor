@@ -20,7 +20,8 @@ still to get. Updated 2026-12-04. What each part is and why is in
 | Handles, RAF 8120-632-A-24 | 2 | in hand |
 | Power button, 12 mm | 1 | in hand |
 | Lamps: two LEDs with holders, resistors and wire | 2 | in hand |
-| 6-32 x 1/4 in hex washer head case screws: 8 side panels, 4 shelf, 4 handles, 4 board, 3 to 6 supply | 23 to 26 | to get |
+| 6-32 x 1/4 in hex washer head case screws: 8 side panels, 4 shelf, 4 handles, 4 board, 3 to 6 supply | 23 to 26 | ordered 2026-12-04 |
+| Countersunk M3 screws and nuts for the mains inlet | 2 + 2 | ordered 2026-12-04 |
 | Rivets, MS20426AD3-4, and spares to practise with | 11 | ordered 2026-12-04, a 1/8 lb bag |
 | Riveting tools: 100 degree countersink cutter (3/8 in, No. 40 pilot, threaded shank), microstop cage, flush rivet set, 2 lb bucking bar | 1 each | ordered 2026-12-04 |
 
@@ -30,7 +31,6 @@ Smaller things the build also needs, whose status is not recorded:
 
 | Item | Qty | Notes |
 | --- | --- | --- |
-| Countersunk M3 screws and nuts for the mains inlet | 2 + 2 | |
 | Stick-on bumpers, 3M SJ5076, one under each foot | 4 | |
 | Rubber U channel for the notch in the shelf's wall, for 1.2 sheet | about 35 mm | no part chosen yet |
 | Cable ties, 2.5 or 3.6 wide | a few | |
